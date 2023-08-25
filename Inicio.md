@@ -1,1 +1,0 @@
-Bem-vindo a documentação dos nossos ETLs.
