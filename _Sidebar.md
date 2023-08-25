@@ -1,3 +1,0 @@
-## Lista Gestante
-
-## Lista Hipertensos
