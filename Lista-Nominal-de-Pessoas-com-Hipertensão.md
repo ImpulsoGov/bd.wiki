@@ -2,7 +2,7 @@
 **Indicador 6** : Proporção de pessoas com hipertensão, com consulta e pressão arterial aferida no semestre [NOTA TÉCNICA Nº 18/2022-SAPS/MS](http://189.28.128.100/dab/docs/portaldab/documentos/nota_tecnica_18.pdf)
 
 O fluxo atual para disponibilização da **Lista Nominal de Pessoas com Hipertensão **é representado pelo fluxograma abaixo:
-![image](https://github.com/ImpulsoGov/bd/assets/65468904/ffd0a773-d613-4691-a640-2d6626080ece)
+![image](https://github.com/ImpulsoGov/bd/assets/65468904/3fe2c54e-4b7f-40fb-b111-80d296d47a5a)
 
 # 1. Código Transmissão
 ## Estrutura do código:
