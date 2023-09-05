@@ -7,8 +7,6 @@ O fluxo atual para disponibilização da **Lista Nominal de Pré-Natal** é repr
 ![image](https://github.com/ImpulsoGov/bd/assets/65468904/5b07c7f8-a9c3-4d51-ab41-c4d6fd33128f)
 
 
-[1. Código de Transmissão](https://github.com/ImpulsoGov/bd/wiki/Lista-Nominal-de-Gestantes/#1-c%C3%B3digo-de-transmiss%C3%A3o-1)
-
 # 1. Código de Transmissão
 O [código](https://github.com/ImpulsoGov/bd/blob/main/Scripts/transmissor_impulso_esus/relatorio_mensal_indicadores.sql) executado durante a transmissão que alimenta a construção da lista nominal de pré-natal é, na verdade, uma camada de dados que trás o **histórico de atendimentos de pré-natal** realizado por cada gestante. Para cada município é armazenado na tabela: `relatorio_mensal_indicadores`
 
