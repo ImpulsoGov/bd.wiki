@@ -1,8 +1,15 @@
+🔗**Links importantes:**
+
+- **Indicador 7:** Proporção de pessoas com diabetes, com consulta e hemoglobina glicada solicitada no semestre. [NOTA TÉCNICA Nº 23/2022-SAPS/MS](http://189.28.128.100/dab/docs/portaldab/documentos/nota_tecnica_23.pdf)
+
 O fluxo atual para disponibilização da **Lista Nominal de Pessoas com Diabetes** é representado pelo fluxograma abaixo:
 
 ![image](https://github.com/ImpulsoGov/bd/assets/65468904/f9649175-3222-49b7-ab6a-071572bdfd40)
 
 <h1>1. Código Transmissão</h1>
+
+[Código de Transmissão](https://github.com/ImpulsoGov/bd/blob/main/Scripts/transmissor_impulso_esus/lista_nominal_diabeticos.sql)
+
 <h2>Estrutura do código:</h2>
 <h3>Denominador</h3>
 <p>A seleção do denominador de pessoas diabeticas é feita com base em duas subconsultas:</p>
