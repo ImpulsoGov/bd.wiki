@@ -209,7 +209,6 @@ id_faixa_etaria | status_usuario_descricao
 6 | 25 a 39 anos
 7 | 40 a 49 anos
 8 | 50 a 64 anos
-  |  
 
 
 
