@@ -13,7 +13,7 @@ Nosso modelo de extração de dados do banco eSUS municipio para o nosso banco.
 ## Listas nominais
 
 Código das nossas listas nominais que são utilizados pelo nosso transmissor para puxar os dados que mostramos nas listas de nossas aplicações.
-- [Lista nominal de Citopatológico](https://github.com/ImpulsoGov/bd/wiki/Lista-Nominal-de-Citopatol%C3%B3gico)
-- [Lista nominal de Gestantes](https://github.com/ImpulsoGov/bd/wiki/Lista-Nominal-de-Gestantes)
+- [Lista Nominal de Citopatológico](https://github.com/ImpulsoGov/bd/wiki/Lista-Nominal-de-Citopatol%C3%B3gico)
+- [Lista Nominal de Pré-natal](https://github.com/ImpulsoGov/bd/wiki/Lista-Nominal-de-Gestantes)
 - [Lista Nominal de Pessoas com Diabetes](https://github.com/ImpulsoGov/bd/wiki/Lista-Nominal-de-Pessoas-com-Diabetes)
 - [Lista Nominal de Pessoas com Hipertensão](https://github.com/ImpulsoGov/bd/wiki/Lista-Nominal-de-Pessoas-com-Hipertens%C3%A3o)
