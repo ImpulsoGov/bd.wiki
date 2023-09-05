@@ -44,22 +44,22 @@ A seleção dos cidadãos que irão compor o numerador é feita com base nas sub
 
 Quatro subconsultas são utilizadas para trazer os dados de vinculação dos pacientes:
 
-1. **Cadastro individual recente ([[link](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L121C3-L149C3)](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L121C3-L149C3))**
+1. **Cadastro individual recente** ([link](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L121C3-L149C3))
     
     Traz para os cidadãos presentes no denominador os dados do cadastro individual mais recente presentes na tabela `tb_fat_cad_individual`: microárea, data do último cadastro individual, dados do estabelecimento, equipe e ACS de cadastro.
     
 
-2. **Visita domiciliar recente ([[link](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L150C3-L167C4)](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L150C3-L167C4))**
+2. **Visita domiciliar recente** ([link](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L150C3-L167C4))
     
     Traz para os cidadãos presentes no denominador os dados da visita domiciliar mais recente presentes na tabela `tb_fat_visita_domiciliar`:  data da última visita e nome do ACS que a realizou.
     
 
-3. **Cadastro domiciliar recente** **([[link](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L168C2-L196C2)](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L168C2-L196C2))**
+3. **Cadastro domiciliar recente** ([link](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L168C2-L196C2))
     
     Traz para os cidadãos presentes no denominador os dados do cadastro da família e domicílio  mais recente presentes na tabela `tb_fat_cad_dom_familia`:  microárea do domicílio, endereço do paciente, data do último cadastro domiciliar, dados do estabelecimento, equipe e ACS de cadastro.
     
 
-4. **Atendimento recente ([[link](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L197C3-L217C2)](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L197C3-L217C2))**
+4. **Atendimento recente** ([link](https://github.com/ImpulsoGov/bd/blob/b31aa6dcc2dc6f70288e91710579f3645c6eb938/Scripts/transmissor_impulso_esus/lista_nominal_hipertensos.sql#L197C3-L217C2))
     
     Traz os dados de atendimento individual mais recente, presentes na tabela `tb_fat_atendimento_individual` para cada cidadão do denominador: Data da última consulta, dados de estabelecimento e equipe que realizou o último atendimento
 
