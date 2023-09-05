@@ -199,5 +199,18 @@ id_status_usuario | status_usuario_descricao
 16 | Coleta vencida
 
 
+<ul>
+<li><strong>faixa_etarias</strong>: para a lista de citopatológico utilizamos as seguintes faixas etarias:</li>
+</ul>
+
+
+id_faixa_etaria | status_usuario_descricao
+-- | --
+6 | 25 a 39 anos
+7 | 40 a 49 anos
+8 | 50 a 64 anos
+  |  
+
+
 
 
