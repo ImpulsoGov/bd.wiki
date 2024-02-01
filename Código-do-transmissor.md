@@ -6,4 +6,4 @@ O programa é baseado em um script SQL que gera os relatórios nominais com os d
 
 Veja mais sobre o funcionamento [aqui](https://www.canva.com/design/DAFoc8VtzV0/8n38KGe3KGHP7G4V0AzSlA/view?utm_content=DAFoc8VtzV0&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink).
 
-# [Código atualizado](https://github.com/ImpulsoGov/bd/blob/main/Scripts/transmissor_impulso_esus/codigo_transmissor.sql)
+# [Código atualizado](https://github.com/ImpulsoGov/bd/blob/main/transmissor_impulso_esus/codigo_transmissor.sql)
