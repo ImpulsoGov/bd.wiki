@@ -7,7 +7,7 @@ O fluxo atual para disponibilização da **Lista Nominal de Citopatológico** é
 # 1. Código de Transmissão
 O resultado do código executado durante a transmissão é armazenado para cada município na tabela `lista_nominal_citopatologico`
 
-No [código de transmissão](https://github.com/ImpulsoGov/bd/blob/main/Scripts/transmissor_impulso_esus/lista_nominal_citopatologico.sql)são adicionadas as principais regras de negócio da Lista Nominal de Ciropatológico.
+No [código de transmissão](https://github.com/ImpulsoGov/bd/blob/main/transmissor_impulso_esus/lista_nominal_citopatologico.sql)são adicionadas as principais regras de negócio da Lista Nominal de Ciropatológico.
 
 ## Estrutura do código
 
