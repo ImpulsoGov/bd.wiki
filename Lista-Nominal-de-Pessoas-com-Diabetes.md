@@ -8,7 +8,7 @@ O fluxo atual para disponibilização da **Lista Nominal de Pessoas com Diabetes
 
 <h1>1. Código Transmissão</h1>
 
-[Código de Transmissão](https://github.com/ImpulsoGov/bd/blob/main/Scripts/transmissor_impulso_esus/lista_nominal_diabeticos.sql)
+[Código de Transmissão](https://github.com/ImpulsoGov/bd/blob/main/transmissor_impulso_esus/lista_nominal_diabeticos.sql)
 
 <h2>Estrutura do código:</h2>
 <h3>Denominador</h3>
